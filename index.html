@@ -1,376 +1,348 @@
 <!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Portafolio de Marc Alvero, desarrollador web junior especializado en PHP, JavaScript y Laravel."
-    />
-    <meta name="author" content="Marc Alvero" />
-    <meta property="og:title" content="Marc Alvero - Desarrollador Web" />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://maarrcc.github.io/portafoli/" />
-    <meta name="keywords" content="portafolio, desarrollador web, PHP, JavaScript, Laravel, Marc Alvero, frontend, backend, proyectos, Barcelona" />
-    <link rel="icon" type="image/png" href="favicon.png" />
-    <link rel="stylesheet" href="css/style.css" />
-    <title>Marc - Desarrollador Web</title>
-    <link
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-      rel="stylesheet"
-    />
-  </head>
-  <body>
-    <!-- Language Switcher -->
-    <div class="language-switcher">
-      <button
-        class="lang-btn active"
-        onclick="changeLanguage('es')"
-        data-lang="es"
-      >
-        ES
-      </button>
-      <button class="lang-btn" onclick="changeLanguage('ca')" data-lang="ca">
-        CA
-      </button>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portafolio de Marc Alvero, desarrollador web junior especializado en PHP, JavaScript y Laravel." />
+  <meta name="author" content="Marc Alvero" />
+  <meta property="og:title" content="Marc Alvero - Desarrollador Web" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://maarrcc.github.io/portafoli/" />
+  <meta name="keywords" content="portafolio, desarrollador web, PHP, JavaScript, Laravel, Marc Alvero, frontend, backend, proyectos, Barcelona" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <title>Marc Alvero — Dev</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <link href="css/style.css" rel="stylesheet" />
+</head>
+<body>
+
+<div id="cursor"></div>
+
+<!-- ARIA live -->
+<div id="aria-live-region" aria-live="polite" role="status" style="position:absolute;left:-9999px"></div>
+
+<!-- Language switcher  (pediente mejor colocacion)-->
+<div class="lang-switch">
+  <button class="lang-btn active" data-lang="es" onclick="setLanguage('es')">ES</button>
+  <button class="lang-btn" data-lang="ca" onclick="setLanguage('ca')">CA</button>
+</div>
+
+<!-- Nav (pediente mejor diseño) -->
+<nav class="nav">
+  <a href="#" class="nav-logo">Marc Alvero</a>
+  <ul class="nav-links">
+    <li><a href="#about"    class="nav-link" data-translate="nav-about">Sobre mí</a></li>
+    <li><a href="#skills"   class="nav-link" data-translate="nav-skills">Habilidades</a></li>
+    <li><a href="#projects" class="nav-link" data-translate="nav-projects">Proyectos</a></li>
+    <li><a href="#contact"  class="nav-link" data-translate="nav-contact">Contacto</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div>
+      <p class="hero-eyebrow" data-translate="hero-eyebrow-text">Desarrollador Web Junior</p>
+      <h1 class="hero-name">Marc<br><em>Alvero</em></h1>
+      <p class="hero-role" data-translate="hero-role-text">PHP · JavaScript · Laravel</p>
     </div>
-
-    <!-- Header -->
-    <header class="header">
-      <div class="header-content">
-        <div class="profile-img">
-          <i class="fas fa-code"></i>
-        </div>
-        <h1 data-translate="name">Marc</h1>
-        <p data-translate="title">Desarrollador Web Junior</p>
-        <p data-translate="subtitle">Me especializo en PHP y JavaScript</p>
-
-        <div class="social-links">
-          <a
-            href="https://github.com/Maarrcc"
-            class="social-link"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <i class="fab fa-github"></i>
-          </a>
-          <a href="mailto:marcalvero651@gmail.com" class="social-link">
-            <i class="fas fa-envelope"></i>
-          </a>
-          <a
-            href="https://es.linkedin.com/in/marc-alvero"
-            class="social-link"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <i class="fab fa-linkedin"></i>
-          </a>
-        </div>
+    <div class="hero-bottom">
+      <div class="hero-socials">
+        <a href="https://github.com/Maarrcc" class="hero-social" target="_blank" rel="noopener">
+          <i class="fab fa-github"></i><span>github.com/Maarrcc</span>
+        </a>
+        <a href="mailto:marcalvero651@gmail.com" class="hero-social">
+          <i class="fas fa-envelope"></i><span>marcalvero651@gmail.com</span>
+        </a>
+        <a href="https://es.linkedin.com/in/marc-alvero" class="hero-social" target="_blank" rel="noopener">
+          <i class="fab fa-linkedin"></i><span>linkedin.com/in/marc-alvero</span>
+        </a>
       </div>
-    </header>
+      <p class="hero-location" data-translate="location">Barcelona, España</p>
+    </div>
+  </div>
 
-    <!-- Navigation -->
-    <nav class="nav">
-      <div class="nav-container">
-        <ul class="nav-links">
-          <li>
-            <a href="#about" class="nav-link" data-translate="nav-about"
-              >Sobre mí</a
-            >
-          </li>
-          <li>
-            <a href="#skills" class="nav-link" data-translate="nav-skills"
-              >Habilidades</a
-            >
-          </li>
-          <li>
-            <a href="#projects" class="nav-link" data-translate="nav-projects"
-              >Proyectos</a
-            >
-          </li>
-          <li>
-            <a href="#contact" class="nav-link" data-translate="nav-contact"
-              >Contacto</a
-            >
-          </li>
+  <div class="hero-right">
+    <span class="hero-bg-text" aria-hidden="true">dev</span>
+    <div class="hero-tags">
+      <span class="tag hot">Backend</span>
+      <span class="tag hot">Frontend</span>
+      <span class="tag">PHP</span>
+      <span class="tag">Laravel</span>
+      <span class="tag">JavaScript</span>
+      <span class="tag">MySQL</span>
+      <span class="tag">WordPress</span>
+      <span class="tag">Git</span>
+      <span class="tag">Docker</span>
+    </div>
+    <p class="hero-desc" data-translate="hero-desc">
+      Desarrollador junior apasionado por crear soluciones web funcionales y bien construidas. Recién graduado en DAW, con proyectos reales que lo demuestran.
+    </p>
+    <a href="#contact" class="hero-cta" data-translate-inner="hero-cta">
+      <span data-translate="hero-cta">Hablemos</span>
+      <i class="fas fa-arrow-right"></i>
+    </a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section about">
+  <div class="section-header">
+    <span class="section-label">01</span>
+    <h2 class="section-title" data-translate="about-title">Sobre mí</h2>
+    <div class="section-rule"></div>
+  </div>
+  <div class="about-grid">
+    <div class="about-text-col reveal">
+      <p class="about-p" data-translate="about-text1">
+        Soy un desarrollador web junior especializado en <strong>PHP y JavaScript</strong>. Recientemente he completado mis estudios de Desarrollo de Aplicaciones Web (DAW), donde adquirí una sólida formación en tecnologías tanto de frontend como de backend.
+      </p>
+      <p class="about-p" data-translate="about-text2">
+        Mi experiencia abarca desde el desarrollo con <strong>PHP y Laravel</strong> hasta la creación de interfaces dinámicas con <strong>JavaScript</strong>. Me especializo en el desarrollo de sistemas de gestión complejos, como EduPlanner, un sistema integral de gestión de horarios académicos.
+      </p>
+    </div>
+    <div class="about-meta-col reveal reveal-delay-1">
+      <div>
+        <p class="about-stack-title" data-translate="stack-backend-label">Stack principal</p>
+        <ul class="stack-list">
+          <li class="stack-item"><i class="fab fa-php"></i> PHP &amp; Laravel</li>
+          <li class="stack-item"><i class="fab fa-js"></i> JavaScript (ES6+)</li>
+          <li class="stack-item"><i class="fas fa-database"></i> MySQL / MariaDB</li>
+          <li class="stack-item"><i class="fab fa-html5"></i> HTML5 &amp; CSS3</li>
+          <li class="stack-item"><i class="fab fa-wordpress"></i> WordPress</li>
+          <li class="stack-item"><i class="fab fa-git-alt"></i> Git &amp; Docker</li>
         </ul>
       </div>
-    </nav>
+      <div class="stat-block reveal reveal-delay-2">
+        <div class="stat">
+          <div class="stat-num">2<span>+</span></div>
+          <div class="stat-label" data-translate="stat-projects">Proyectos reales</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">DAW</div>
+          <div class="stat-label" data-translate="stat-degree">Titulación</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">BCN</div>
+          <div class="stat-label" data-translate="stat-location">Ubicación</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">∞</div>
+          <div class="stat-label" data-translate="stat-learning">Aprendizaje</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <!-- About Section -->
-    <section id="about" class="section">
-      <div class="container">
-        <h2 class="section-title" data-translate="about-title">Sobre mí</h2>
-        <p class="section-subtitle" data-translate="about-subtitle">
-          Desarrollador apasionado por crear soluciones tecnológicas innovadoras
+<!-- SKILLS -->
+<section id="skills" class="section skills">
+  <div class="section-header">
+    <span class="section-label">02</span>
+    <h2 class="section-title" data-translate="skills-title">Habilidades</h2>
+    <div class="section-rule"></div>
+  </div>
+  <div class="skills-cards">
+    <div class="skill-card reveal">
+      <p class="skill-num">01</p>
+      <div class="skill-icon"><i class="fas fa-server"></i></div>
+      <h3 class="skill-title" data-translate="skill-backend">Backend</h3>
+      <ul class="skill-list">
+        <li>PHP</li><li>Laravel</li><li>Node.js</li><li>APIs RESTful</li>
+      </ul>
+    </div>
+    <div class="skill-card reveal reveal-delay-1">
+      <p class="skill-num">02</p>
+      <div class="skill-icon"><i class="fas fa-paint-brush"></i></div>
+      <h3 class="skill-title" data-translate="skill-frontend">Frontend</h3>
+      <ul class="skill-list">
+        <li>JavaScript</li><li>HTML5</li><li>CSS3</li><li>Bootstrap</li>
+      </ul>
+    </div>
+    <div class="skill-card reveal reveal-delay-2">
+      <p class="skill-num">03</p>
+      <div class="skill-icon"><i class="fas fa-database"></i></div>
+      <h3 class="skill-title" data-translate="skill-database">Base de Datos</h3>
+      <ul class="skill-list">
+        <li>MySQL</li><li>MariaDB</li><li>Consultas complejas</li><li>Modelado</li>
+      </ul>
+    </div>
+    <div class="skill-card reveal reveal-delay-3">
+      <p class="skill-num">04</p>
+      <div class="skill-icon"><i class="fas fa-tools"></i></div>
+      <h3 class="skill-title" data-translate="skill-tools">Herramientas</h3>
+      <ul class="skill-list">
+        <li>Git</li><li>Docker</li><li>WordPress</li><li>VS Code</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section projects">
+  <div class="section-header">
+    <span class="section-label">03</span>
+    <h2 class="section-title" data-translate="projects-title">Proyectos</h2>
+    <div class="section-rule"></div>
+  </div>
+
+  <!-- Project 1 -->
+  <div class="project-item reveal">
+    <div class="project-row">
+      <div class="project-num">01</div>
+      <div class="project-main">
+        <p class="project-subtitle-text" data-translate="project-subtitle">Sistema de gestión académica</p>
+        <h3 class="project-name">EduPlanner</h3>
+        <p class="project-desc" data-translate="project-description">
+          Sistema completo de gestión de horarios académicos desarrollado como proyecto final de DAW. Permite gestionar eficientemente horarios, aulas, profesores y estudiantes.
         </p>
-
-        <div class="about-content">
-          <div class="about-text">
-            <p data-translate="about-text1">
-              Soy un desarrollador web junior especializado en PHP y JavaScript.
-              Recientemente he completado mis estudios de Desarrollo de
-              Aplicaciones Web (DAW), donde he adquirido una sólida formación en
-              tecnologías tanto de frontend como de backend.
-            </p>
-            <br />
-            <p data-translate="about-text2">
-              Mi experiencia abarca desde el desarrollo con PHP y Laravel hasta
-              la creación de interfaces dinámicas con JavaScript. Me especializo
-              en el desarrollo de sistemas de gestión complejos, como mi
-              proyecto destacado EduPlanner, un sistema integral de gestión de
-              horarios académicos.
-            </p>
-          </div>
-
-          <div class="skills-grid">
-            <div class="skill-card">
-              <div class="skill-icon"><i class="fab fa-php"></i></div>
-              <h3>Backend</h3>
-              <p data-translate="backend-desc">
-                PHP, Laravel, MySQL, APIs RESTful
-              </p>
-            </div>
-            <div class="skill-card">
-              <div class="skill-icon"><i class="fab fa-react"></i></div>
-              <h3>Frontend</h3>
-              <p data-translate="frontend-desc">
-                JavaScript, HTML5, CSS3, Bootstrap
-              </p>
-            </div>
-          </div>
+        <button class="toggle-btn" onclick="toggleDetails('p1')">
+          <span data-translate="show-details">Ver detalles</span> <i class="fas fa-plus"></i>
+        </button>
+      </div>
+      <div class="project-techs">
+        <p class="project-techs-label" data-translate="project-tech-title">Stack</p>
+        <div class="tech-pills">
+          <span class="tech-pill">PHP</span>
+          <span class="tech-pill">MySQL</span>
+          <span class="tech-pill">JavaScript</span>
+          <span class="tech-pill">HTML5</span>
+          <span class="tech-pill">CSS3</span>
         </div>
       </div>
-    </section>
+      <div class="project-action">
+        <a href="https://github.com/Maarrcc" class="project-link" target="_blank" rel="noopener">
+          <i class="fab fa-github"></i> <span data-translate="view-code">Código</span>
+        </a>
+      </div>
+    </div>
+    <div class="project-details-panel" id="details-p1">
+      <div>
+        <h5 data-translate="project-features-title">Características</h5>
+        <ul data-translate="project-features">
+          <li>Gestión completa de horarios académicos</li>
+          <li>Sistema de reservas de aulas</li>
+          <li>Panel de administración avanzado</li>
+          <li>Interfaz responsive y moderna</li>
+          <li>Sistema de notificaciones</li>
+          <li>Reportes y estadísticas</li>
+        </ul>
+      </div>
+      <div>
+        <h5 data-translate="project-challenges-title">Desafíos</h5>
+        <ul data-translate="project-challenges">
+          <li>Algoritmos complejos de asignación de horarios</li>
+          <li>Gestión de conflictos de horarios</li>
+          <li>Optimización de consultas de base de datos</li>
+          <li>Implementación de sistema de permisos</li>
+          <li>Diseño responsive para múltiples dispositivos</li>
+        </ul>
+      </div>
+    </div>
+  </div>
 
-    <!-- Skills Section -->
-    <section id="skills" class="section" style="background: var(--bg-light)">
-      <div class="container">
-        <h2 class="section-title" data-translate="skills-title">
-          Habilidades Técnicas
-        </h2>
-        <p class="section-subtitle" data-translate="skills-subtitle">
-          Tecnologías y herramientas que domino
+  <!-- Project 2 -->
+  <div class="project-item reveal reveal-delay-1">
+    <div class="project-row">
+      <div class="project-num">02</div>
+      <div class="project-main">
+        <p class="project-subtitle-text" data-translate="project2-subtitle">Sitio web corporativo</p>
+        <h3 class="project-name">TecnoCable JJF</h3>
+        <p class="project-desc" data-translate="project2-description">
+          Sitio web corporativo desarrollado con WordPress. Incluye optimización SEO, gestión de cookies GDPR y diseño moderno responsive con herramientas profesionales.
         </p>
-
-        <div class="skills-grid">
-          <div class="skill-card">
-            <div class="skill-icon"><i class="fas fa-server"></i></div>
-            <h3 data-translate="skill-backend">Desarrollo Backend</h3>
-            <p>PHP, Laravel, Node.js</p>
-          </div>
-          <div class="skill-card">
-            <div class="skill-icon"><i class="fas fa-paint-brush"></i></div>
-            <h3 data-translate="skill-frontend">Desarrollo Frontend</h3>
-            <p>JavaScript, HTML, CSS</p>
-          </div>
-          <div class="skill-card">
-            <div class="skill-icon"><i class="fas fa-database"></i></div>
-            <h3 data-translate="skill-database">Base de Datos</h3>
-            <p>MySQL, MariaDB</p>
-          </div>
-          <div class="skill-card">
-            <div class="skill-icon"><i class="fas fa-tools"></i></div>
-            <h3 data-translate="skill-tools">Herramientas</h3>
-            <p>Git, Docker, WordPress, VS Code</p>
-          </div>
+        <button class="toggle-btn" onclick="toggleDetails('p2')">
+          <span data-translate="show-details">Ver detalles</span> <i class="fas fa-plus"></i>
+        </button>
+      </div>
+      <div class="project-techs">
+        <p class="project-techs-label" data-translate="project-tech-title">Stack</p>
+        <div class="tech-pills">
+          <span class="tech-pill">WordPress</span>
+          <span class="tech-pill">Kubio</span>
+          <span class="tech-pill">Yoast SEO</span>
+          <span class="tech-pill">PHP</span>
+          <span class="tech-pill">CSS3</span>
         </div>
       </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="section projects">
-      <div class="container">
-        <h2 class="section-title" data-translate="projects-title">
-          Proyectos Destacados
-        </h2>
-        <p class="section-subtitle" data-translate="projects-subtitle">
-          Aplicaciones reales desarrolladas durante mi formación
-        </p>
-
-        <!-- Featured Project -->
-        <div class="project-featured">
-          <div class="project-header">
-            <h3>EduPlanner - Sistema de Gestió d'Horaris</h3>
-            <p data-translate="project-subtitle">
-              Sistema integral de gestión de horarios académicos
-            </p>
-          </div>
-
-          <div class="project-content">
-            <div class="project-details">
-              <div>
-                <h4 data-translate="project-desc-title">
-                  Descripción del Proyecto
-                </h4>
-                <p data-translate="project-description">
-                  EduPlanner es un sistema completo de gestión de horarios
-                  académicos desarrollado como proyecto final de DAW. La
-                  aplicación permite a instituciones educativas gestionar de
-                  manera eficiente horarios, aulas, profesores y estudiantes,
-                  con una interfaz intuitiva y funcionalidades avanzadas.
-                </p>
-
-                <h4
-                  data-translate="project-features-title"
-                  style="margin-top: 20px"
-                >
-                  Características Principales
-                </h4>
-                <ul data-translate="project-features">
-                  <li>Gestión completa de horarios académicos</li>
-                  <li>Sistema de reservas de aulas</li>
-                  <li>Panel de administración avanzado</li>
-                  <li>Interfaz responsive y moderna</li>
-                  <li>Sistema de notificaciones</li>
-                  <li>Reportes y estadísticas</li>
-                </ul>
-              </div>
-
-              <div>
-                <h4 data-translate="project-tech-title">
-                  Tecnologías Utilizadas
-                </h4>
-                <div class="tech-stack">
-                  <span class="tech-tag">PHP</span>
-                  <span class="tech-tag">MySQL</span>
-                  <span class="tech-tag">JavaScript</span>
-                  <span class="tech-tag">HTML5</span>
-                  <span class="tech-tag">CSS3</span>
-                </div>
-
-                <h4
-                  data-translate="project-challenges-title"
-                  style="margin-top: 20px"
-                >
-                  Desafíos Superados
-                </h4>
-                <ul data-translate="project-challenges">
-                  <li>Algoritmos complejos de asignación de horarios</li>
-                  <li>Gestión de conflictos de horarios</li>
-                  <li>Optimización de consultas de base de datos</li>
-                  <li>Implementación de sistema de permisos</li>
-                  <li>Diseño responsive para múltiples dispositivos</li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="project-links">
-              <a
-                href="https://github.com/Maarrcc"
-                class="btn btn-secondary"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <i class="fab fa-github"></i>
-                <span data-translate="view-code">Ver Código</span>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- WordPress Project -->
-        <div class="project-featured">
-          <div class="project-header">
-            <h3>TecnoCable JJF - Sitio Web Corporativo</h3>
-            <p data-translate="project2-subtitle">
-              Desarrollo de sitio web empresarial con WordPress
-            </p>
-          </div>
-
-          <div class="project-content">
-            <div class="project-details">
-              <div>
-                <h4 data-translate="project-desc-title">
-                  Descripción del Proyecto
-                </h4>
-                <p data-translate="project2-description">
-                  Sitio web corporativo desarrollado con WordPress para TecnoCable JJF. El proyecto incluye optimización SEO, gestión de cookies, gestión de caché con WP Super Cache y un diseño moderno y responsive utilizando herramientas profesionales. Actualmente en fase final de desarrollo, pendiente de contenido multimedia del cliente.
-                </p>
-
-                <h4 data-translate="project-features-title" style="margin-top: 20px">
-                  Características Principales
-                </h4>
-                <ul data-translate="project2-features">
-                  <li>Diseño responsive y moderno con Kubio</li>
-                  <li>Optimización SEO con Yoast SEO</li>
-                  <li>Gestión de cookies con Compilaz</li>
-                  <li>Gestión de caché con WP Super Cache</li>
-                  <li>Integración con redes sociales</li>
-                  <li>Formularios de contacto optimizados</li>
-                  <li>Galería de imágenes dinámica</li>
-                </ul>
-              </div>
-
-              <div>
-                <h4 data-translate="project-tech-title">
-                  Tecnologías Utilizadas
-                </h4>
-                <div class="tech-stack">
-                  <span class="tech-tag">WordPress</span>
-                  <span class="tech-tag">Kubio</span>
-                  <span class="tech-tag">Yoast SEO</span>
-                  <span class="tech-tag">WP Super Cache</span>
-                  <span class="tech-tag">PHP</span>
-                  <span class="tech-tag">JavaScript</span>
-                  <span class="tech-tag">CSS3</span>
-                  <span class="tech-tag">HTML5</span>
-                </div>
-
-                <h4 data-translate="project-challenges-title" style="margin-top: 20px">
-                  Desafíos Superados
-                </h4>
-                <ul data-translate="project2-challenges">
-                  <li>Optimización del rendimiento del sitio</li>
-                  <li>Implementación de políticas de cookies GDPR</li>
-                  <li>Configuración avanzada de SEO</li>
-                  <li>Diseño adaptativo para todo tipo de dispositivos</li>
-                  <li>Integración de plugins manteniendo el rendimiento</li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="project-links">
-              <a href="https://www.tecnocablejjf.com/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
-                <i class="fas fa-external-link-alt"></i>
-                <span data-translate="view-live">Ver Sitio Web</span>
-              </a>
-            </div>
-          </div>
-        </div>
+      <div class="project-action">
+        <a href="https://www.tecnocablejjf.com/" class="project-link" target="_blank" rel="noopener">
+          <i class="fas fa-external-link-alt"></i> <span data-translate="view-live">Visitar</span>
+        </a>
       </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section contact">
-      <div class="container">
-        <div class="contact-content">
-          <h2 class="section-title" data-translate="contact-title">
-            ¿Trabajamos juntos?
-          </h2>
-          <p class="section-subtitle" data-translate="contact-subtitle">
-            Estoy disponible para nuevos proyectos y oportunidades laborales.
-            ¡No dudes en contactarme!
-          </p>
-
-          <div class="contact-info">
-            <div class="contact-item">
-              <i class="fas fa-envelope"></i>
-              <span>marcalvero651@gmail.com</span>
-            </div>
-            <div class="contact-item">
-              <i class="fab fa-github"></i>
-              <span>github.com/Maarrcc</span>
-            </div>
-            <div class="contact-item">
-              <i class="fas fa-map-marker-alt"></i>
-              <span data-translate="location">Barcelona, España</span>
-            </div>
-          </div>
-        </div>
+    </div>
+    <div class="project-details-panel" id="details-p2">
+      <div>
+        <h5 data-translate="project-features-title">Características</h5>
+        <ul data-translate="project2-features">
+          <li>Diseño responsive y moderno con Kubio</li>
+          <li>Optimización SEO con Yoast SEO</li>
+          <li>Gestión de cookies con Compilaz</li>
+          <li>Gestión de caché con WP Super Cache</li>
+          <li>Integración con redes sociales</li>
+          <li>Formularios de contacto optimizados</li>
+          <li>Galería de imágenes dinámica</li>
+        </ul>
       </div>
-    </section>
+      <div>
+        <h5 data-translate="project-challenges-title">Desafíos</h5>
+        <ul data-translate="project2-challenges">
+          <li>Optimización del rendimiento del sitio</li>
+          <li>Implementación de políticas de cookies GDPR</li>
+          <li>Configuración avanzada de SEO</li>
+          <li>Diseño adaptativo para todo tipo de dispositivos</li>
+          <li>Integración de plugins manteniendo el rendimiento</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <script src="js/script.js" defer></script>
-  </body>
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="reveal">
+    <h2 class="contact-big" data-translate="contact-title-split">¿Trabajamos<br><em>juntos?</em></h2>
+    <p class="contact-sub" data-translate="contact-subtitle">Disponible para proyectos y oportunidades</p>
+  </div>
+  <div class="contact-items reveal reveal-delay-1">
+    <div class="contact-item">
+      <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+      <div>
+        <p class="contact-info-label">Email</p>
+        <p class="contact-info-value"><a href="mailto:marcalvero651@gmail.com">marcalvero651@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="contact-item">
+      <div class="contact-icon"><i class="fab fa-github"></i></div>
+      <div>
+        <p class="contact-info-label">GitHub</p>
+        <p class="contact-info-value"><a href="https://github.com/Maarrcc" target="_blank" rel="noopener">github.com/Maarrcc</a></p>
+      </div>
+    </div>
+    <div class="contact-item">
+      <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+      <div>
+        <p class="contact-info-label">LinkedIn</p>
+        <p class="contact-info-value"><a href="https://es.linkedin.com/in/marc-alvero" target="_blank" rel="noopener">linkedin.com/in/marc-alvero</a></p>
+      </div>
+    </div>
+    <div class="contact-item">
+      <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+      <div>
+        <p class="contact-info-label" data-translate="contact-location-label">Ubicación</p>
+        <p class="contact-info-value" data-translate="location">Barcelona, España</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p class="footer-copy">© 2026 Marc Alvero</p>
+  <a href="#" class="footer-back"><i class="fas fa-arrow-up"></i> <span data-translate="back-top">Volver arriba</span></a>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
 </html>
